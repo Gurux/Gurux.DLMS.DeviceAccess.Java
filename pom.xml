@@ -2,7 +2,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.gurux</groupId>
   <artifactId>gurux.dlms.deviceaccess</artifactId>
-  <version>0.0.1-SNAPSHOT</version>
+  <version>0.0.2-SNAPSHOT</version>
   <name>Gurux DLMS DeviceAccess Java</name>
   <description>Transport-independent DLMS/COSEM device access, certificates and firmware updates.</description>
   <url>https://www.gurux.fi/</url>
