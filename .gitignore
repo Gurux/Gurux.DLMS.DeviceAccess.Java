@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+.superpowers/
+/.settings
+/docs
+.project
+.classpath
+/src/test
