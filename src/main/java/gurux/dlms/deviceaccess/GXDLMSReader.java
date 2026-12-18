@@ -375,6 +375,15 @@ public class GXDLMSReader implements AutoCloseable {
                         int previousPosition = buffer.position();
                         complete = client.getData(buffer, reply, notify);
                         if (notify.isNotify() && notify.isComplete() && !notify.isMoreData()) {
+                            if (notify.getCommand() == Command.DATA_NOTIFICATION
+                                    && (notify.getInvokeId() & 0x40000000L) != 0) {
+                                for (byte[] frame : client.dataNotificationConfirm(notify)) {
+                                    trace("TX: " + GXDLMSTranslator.toHex(frame));
+                                    observe(onPacketTrace, new GXPacketTrace(true, frame));
+                                    session.await(media.sendAsync(frame, null), remainingWait());
+                                    lastSend = System.nanoTime();
+                                }
+                            }
                         boolean previous = inCallback.get();
                         inCallback.set(true);
                         try {
