@@ -2,7 +2,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.gurux</groupId>
   <artifactId>gurux.dlms.deviceaccess</artifactId>
-  <version>1.0.4-SNAPSHOT</version>
+  <version>1.0.4</version>
   <name>Gurux DLMS DeviceAccess Java</name>
   <description>Transport-independent DLMS/COSEM device access, certificates and firmware updates.</description>
   <url>https://www.gurux.fi/</url>
@@ -21,7 +21,7 @@
     <connection>scm:git:https://github.com/Gurux/Gurux.DLMS.DeviceAccess.Java.git</connection>
     <developerConnection>scm:git:https://github.com/Gurux/Gurux.DLMS.DeviceAccess.Java.git</developerConnection>
     <url>https://github.com/Gurux/Gurux.DLMS.DeviceAccess.Java</url>
-    <tag>HEAD</tag>
+    <tag>v1.0.4</tag>
   </scm>
   <properties>
     <maven.compiler.release>17</maven.compiler.release>
